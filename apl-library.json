@@ -1,0 +1,20 @@
+{
+  "name": "gdrive_suite",
+  "package": "gdrive-suite",
+  "version": "1.0.0",
+  "title": "مكتبة gdrive_suite للغة APL",
+  "description": "مكتبة gdrive_suite للغة APL. كلمات عربية للغة APL تلف حزمة gdrive_suite.",
+  "entry": "gdrive_suite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gdrive-suite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gdrive_suite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gdrive_suite"
+}
